@@ -35,7 +35,6 @@ I'm **Ilkin Azimzade**, a Germany-based warehouse automation and robotics specia
 
 <p align="center">
   <strong>LKNZMZD</strong> · Independent engineering initiative<br/>
-  <a href="https://www.lknzmzd.net/">Biography &amp; official portfolio</a> ·
-  <a href="https://www.lknzmzd.net/assets/profile.jpg">Official portrait</a><br/>
+  <a href="https://www.lknzmzd.net/">Biography &amp; official portfolio</a><br/>
   <sub>Independent projects and experimental prototypes; not certified production products.</sub>
 </p>
