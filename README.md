@@ -1,35 +1,56 @@
-# Ilkin Azimzade | LKNZMZD
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Ilkin Azimzade — LKNZMZD Engineering Lab | Robotics and Automation Systems" width="100%" />
+</p>
 
-**Warehouse Automation & Robotics Specialist · Applied AI · Engineering Systems**
+<h1 align="center">Ilkin Azimzade</h1>
+<p align="center"><strong>Warehouse Automation &amp; Robotics Specialist</strong><br/>
+Industrial Automation · Applied AI · Embedded Systems</p>
 
-Based in Germany, I work where industrial automation, physical robotics and software meet. My focus is on operational reliability, autonomous mobile robot (AMR) systems, incident diagnostics and practical engineering tools.
+<p align="center">
+  <a href="https://www.lknzmzd.net/"><strong>Personal Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.lknzmzd.com/"><strong>Engineering Lab</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/lknzmzd/"><strong>LinkedIn</strong></a>
+</p>
 
-LKNZMZD is my independent engineering initiative for exploring and developing intelligent systems, software and hardware prototypes.
+---
 
-## Selected public projects
+I work at the intersection of physical automation and software, with a focus on AMR systems, operational reliability and industrial diagnostics. Based in Germany, I develop independent robotics and intelligent software projects through **LKNZMZD**.
 
-| Project | Focus |
-| --- | --- |
-| [LKNZMZD JARVIS](https://github.com/lknzmzd/LKNZMZD-JARVIS) | Experimental AI assistant and human–machine interaction |
-| [LKNZMZD NEXUS](https://github.com/lknzmzd/LKNZMZD-NEXUS) | Engineering software and systems development |
-| [LKNZMZD DOCKLINE](https://github.com/lknzmzd/LKNZMZD-DOCKLINE) | Warehouse and logistics simulation |
-| [Warehouse Incident Analysis Tool](https://github.com/lknzmzd/warehouse-incident-analysis-tool) | Structured incident analysis and reporting |
-| [Robotics Observer System](https://github.com/lknzmzd/robotics-observer-system) | Robotics experimentation and coordinated motion |
+## Featured systems
 
-## Technical focus
+### 01 / Intelligent systems
 
-- Industrial and warehouse automation, AMR monitoring and troubleshooting
-- Python, JavaScript, APIs and operational dashboards
-- Applied AI, intelligent assistants and automation workflows
-- Embedded systems, sensors, servo systems and hardware prototyping
+**[LKNZMZD JARVIS](https://github.com/lknzmzd/LKNZMZD-JARVIS)**  
+Experimental AI assistant, human–machine interaction and intelligent workflows.
 
-## Official profiles and websites
+**[LKNZMZD NEXUS](https://github.com/lknzmzd/LKNZMZD-NEXUS)**  
+Engineering software and modular systems development.
 
-| Resource | Link |
-| --- | --- |
-| Personal portfolio and biography | [www.lknzmzd.net](https://www.lknzmzd.net/) |
-| Engineering platform | [www.lknzmzd.com](https://www.lknzmzd.com/) |
-| LinkedIn | [linkedin.com/in/lknzmzd](https://www.linkedin.com/in/lknzmzd/) |
-| Professional portrait | [Official profile photograph](https://www.lknzmzd.net/assets/profile.jpg) |
+### 02 / Industrial automation
 
-Projects are independent unless explicitly stated otherwise. Experimental systems and prototypes should not be interpreted as certified production products.
+**[LKNZMZD DOCKLINE](https://github.com/lknzmzd/LKNZMZD-DOCKLINE)**  
+Warehouse operations and logistics simulation.
+
+**[Warehouse Incident Analysis Tool](https://github.com/lknzmzd/warehouse-incident-analysis-tool)**  
+Structured incident diagnostics, log parsing and reporting.
+
+### 03 / Physical robotics
+
+**[Robotics Observer System](https://github.com/lknzmzd/robotics-observer-system)**  
+Hardware experimentation and coordinated robotic motion.
+
+## Engineering focus
+
+- **Automation:** AMR systems, warehouse robotics, monitoring and technical diagnostics.
+- **Software:** Python, JavaScript, APIs, operational dashboards and workflows.
+- **Intelligence:** Applied AI, intelligent assistants and human–machine interfaces.
+- **Hardware:** Embedded systems, sensors, servos and physical prototypes.
+
+---
+
+<p align="center">
+  <strong>LKNZMZD</strong> · Independent engineering initiative<br/>
+  <a href="https://www.lknzmzd.net/">Biography &amp; official portfolio</a> ·
+  <a href="https://www.lknzmzd.net/assets/profile.jpg">Official portrait</a><br/>
+  <sub>Independent projects and experimental prototypes; not certified production products.</sub>
+</p>
